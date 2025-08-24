@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score
+Naive Bayes,0.3785,0.3568,0.3646,0.2764
+Decision Tree,0.3155,0.3152,0.3152,0.3152
+MLP Classifier,0.4006,0.4305,0.3898,0.3431
